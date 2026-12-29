@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-copy]').forEach(el=>el.addEventListener('click',()=>navigator.clipboard?.writeText(el.dataset.copy)));
